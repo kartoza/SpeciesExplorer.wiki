@@ -68,9 +68,10 @@ If you use this data in a publication, don't forget to be nice and cite WorldCli
 > Fick, S.E. and R.J. Hijmans, 2017. Worldclim 2: New 1-km spatial resolution climate surfaces for global land areas. International Journal of Climatology.
 
 
+Now extract the climate data into your preferred place on your hard drive. In my examples in this document I will work only with "tmin" (minimum temperature). In practice you should select more / all of the datasets they provide, including the bioclimatic variables.
 
+Once the data are extracted, add the climate layers to your QGIS project
 
-
-
+![2018-12-09 07_11_05-_untitled project - qgis](https://user-images.githubusercontent.com/178003/49693656-adcc4b00-fb81-11e8-8aab-c2192a44dcae.png)
 
 
