@@ -49,10 +49,23 @@ Now run through the openModellerSetup executable, giving it the needed permissio
 ![2018-12-09 06_47_51-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693543-6d1f0280-fb7e-11e8-85d5-5ffa21054028.png)
 
 
+## Fetch climate data
+
+If you are just starting out with Ecological niche modelling, you can fetch some global climate data from the [worldclim.org](http://worldclim.org/version2) website:
 
 
+![2018-12-09 06_58_19-worldclim version2 _ worldclim - global climate data](https://user-images.githubusercontent.com/178003/49693596-df441700-fb7f-11e8-9486-afcd07996450.png)
+
+Unless you are working in an environment with limited internet access or your hardware is old, I suggest fetching the "30 seconds" datasets. They will take a while to download, so go and have a cup of coffee while you wait...
 
 
+![2018-12-09 06_58_24-window](https://user-images.githubusercontent.com/178003/49693595-df441700-fb7f-11e8-9840-a5203034a2fd.png)
+
+
+If you use this data in a publication, don't forget to be nice and cite WorldClim correctly:
+
+
+> Fick, S.E. and R.J. Hijmans, 2017. Worldclim 2: New 1-km spatial resolution climate surfaces for global land areas. International Journal of Climatology.
 
 
 
