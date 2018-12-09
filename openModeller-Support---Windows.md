@@ -75,3 +75,5 @@ Once the data are extracted, add the climate layers to your QGIS project
 ![2018-12-09 07_11_05-_untitled project - qgis](https://user-images.githubusercontent.com/178003/49693656-adcc4b00-fb81-11e8-8aab-c2192a44dcae.png)
 
 
+
+# To be continued...
