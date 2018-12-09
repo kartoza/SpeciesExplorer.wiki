@@ -37,6 +37,9 @@ Now run through the openModellerSetup executable, giving it the needed permissio
 
 ![2018-12-09 06_47_03-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693538-6bedd580-fb7e-11e8-8ee1-e485de30e981.png)
 
+![2018-12-09 06_47_47-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693544-6d1f0280-fb7e-11e8-9a54-56ebe0873e8e.png)
+
+
 ![2018-12-09 06_45_50-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693539-6bedd580-fb7e-11e8-976d-6ecba406fdae.png)
 
 
@@ -45,7 +48,6 @@ Now run through the openModellerSetup executable, giving it the needed permissio
 
 ![2018-12-09 06_47_51-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693543-6d1f0280-fb7e-11e8-85d5-5ffa21054028.png)
 
-![2018-12-09 06_47_47-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693544-6d1f0280-fb7e-11e8-9a54-56ebe0873e8e.png)
 
 
 
