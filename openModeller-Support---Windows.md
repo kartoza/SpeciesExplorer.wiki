@@ -74,6 +74,10 @@ Once the data are extracted, add the climate layers to your QGIS project
 
 ![2018-12-09 07_11_05-_untitled project - qgis](https://user-images.githubusercontent.com/178003/49693656-adcc4b00-fb81-11e8-8aab-c2192a44dcae.png)
 
+I organised mine nicely in groups and subgroups like this:
+
+![2018-12-09 21_38_04-world-openmodeller - qgis](https://user-images.githubusercontent.com/178003/49701975-c7aa7400-fbfb-11e8-9184-9fd597d4af13.png)
+
 
 
 # To be continued...
