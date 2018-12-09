@@ -29,13 +29,15 @@ That's all part of the long sad story of how sourceforge (which was once the Git
 
 Now run through the openModellerSetup executable, giving it the needed permissions along the way...
 
+![2018-12-09 06_45_33-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693540-6bedd580-fb7e-11e8-9047-589414c7a787.png)
+
+![2018-12-09 06_45_25-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693541-6c866c00-fb7e-11e8-875d-7a8d78ba42a4.png)
+
 ![2018-12-09 06_47_03-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693538-6bedd580-fb7e-11e8-8ee1-e485de30e981.png)
 
 ![2018-12-09 06_45_50-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693539-6bedd580-fb7e-11e8-976d-6ecba406fdae.png)
 
-![2018-12-09 06_45_33-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693540-6bedd580-fb7e-11e8-9047-589414c7a787.png)
 
-![2018-12-09 06_45_25-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693541-6c866c00-fb7e-11e8-875d-7a8d78ba42a4.png)
 
 ![2018-12-09 06_48_00-openmodeller 1 5 0 setup](https://user-images.githubusercontent.com/178003/49693542-6c866c00-fb7e-11e8-9109-b637a2913ff6.png)
 
